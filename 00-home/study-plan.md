@@ -14,14 +14,14 @@ Goal: every chapter's reading path ticked once, its "Make" items done, its error
 | 2 | [[Hist Ch2 Ancient World Civilizations]] |  |  | [[Math Ch2 Equations and Inequalities]] |  |
 | 3 | [[Hist Ch3 Ethiopia and the Horn to the 13th Century]] | [[Geog Ch2 Geology and Landforms]] |  | [[Math Ch3 Functions]] | [[The Geography of Ethiopian History]] |
 | 4 | [[Hist Ch4 The Middle Ages and Early Modern World]] |  | [[Econ Ch1 Economic Foundations]] | (catch-up) | [[Economic Ideas in History]] |
-| 5 | [[Hist Ch5 Peoples and States of Africa to 1500]] | [[Geog Ch3 Climate]] |  | [[Math Ch4 Trigonometry]] · [[Math Ch7 Vectors]] | [[Trade and Globalization]] |
+| 5 | [[Hist Ch5 Peoples and States of Africa to 1500]] | [[Geog Ch3 Climate]] |  | [[Math Ch4 Trigonometry]] · [[Math Ch8 Vectors]] | [[Trade and Globalization]] |
 | 6 | [[Hist Ch6 Africa and the Outside World 1500-1880s]] |  | [[Econ Ch2 Demand and Supply]] | [[Math Ch6 Coordinate Geometry and Transformations]] | [[Lines Slopes and Constraints]] |
 | 7 | [[Hist Ch7 Ethiopia 13th to Mid-16th Century]] | [[Geog Ch5 Population]] | [[Econ Ch3 Consumer Behaviour]] | (catch-up) | [[Migration and Population Movement]] |
 | 8 | [[Hist Ch8 Ethiopia Mid-16th to Mid-19th Century]] |  | [[Econ Ch4 Production and Cost]] | [[Math Ch5 Geometry and Measurement]] |  |
 | 9 | [[Hist Ch9 The Age of Revolutions]] |  | [[Econ Ch5 Market Structures]] | [[Math Ch9 Statistics and Probability]] |  |
 | 10 | [[Hist Ch10 Capitalism and Nationalism]] |  | [[Econ Ch6 Market Failure and Consumer Protection]] | (catch-up) |  |
 | 11 | [[Hist Ch11 Colonial Africa]] | [[Geog Ch6 Economic Activities and Development]] | [[Econ Ch7 Money Banking and Finance]] | (catch-up) | [[Coffee and Cash Crops]] |
-| 12 | [[Hist Ch12 Ethiopia Mid-19th Century to 1941]] |  | [[Econ Ch11 International Trade and Finance]] | [[Math Ch8 Matrices and Determinants]] | [[Trade and Globalization]] |
+| 12 | [[Hist Ch12 Ethiopia Mid-19th Century to 1941]] |  | [[Econ Ch11 International Trade and Finance]] | [[Math Ch7 Matrices and Determinants]] | [[Trade and Globalization]] |
 | 13 | [[Hist Ch13 The Age of World Wars]] |  | [[Econ Ch8 Macroeconomics and National Income]] | [[Math Ch10 Sequences and Series]] | [[Unemployment and Inflation]] · [[Economic Ideas in History]] · [[Growth Rates and Interest]] |
 | 14 | [[Hist Ch14 Global Developments Since 1945]] |  | [[Econ Ch9 Aggregate Analysis]] | (catch-up) |  |
 | 15 | [[Hist Ch15 Ethiopia 1941-1991]] | [[Geog Ch8 Contemporary Geographic Issues]] | [[Econ Ch13 The Ethiopian Economy]] | [[Math Ch11 Calculus]] | [[Land and Agriculture in Ethiopia]] · [[Famine Drought and Politics]] · [[Ethiopian Development Across Governments]] |

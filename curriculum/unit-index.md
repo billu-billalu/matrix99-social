@@ -127,7 +127,7 @@ Every unit of the 2023 Grade 9–12 textbooks and its chapter. The last column r
 | 9.5 | [[Math 9.5 Introduction to Trigonometry]] | [[Math Ch4 Trigonometry]] | |
 | 9.6 | [[Math 9.6 Regular Polygons]] | [[Math Ch5 Geometry and Measurement]] | |
 | 9.7 | [[Math 9.7 Congruency and Similarity]] | [[Math Ch5 Geometry and Measurement]] | |
-| 9.8 | [[Math 9.8 Vectors in Two Dimensions]] | [[Math Ch7 Vectors]] | |
+| 9.8 | [[Math 9.8 Vectors in Two Dimensions]] | [[Math Ch8 Vectors]] | |
 | 9.9 | [[Math 9.9 Statistics and Probability]] | [[Math Ch9 Statistics and Probability]] | |
 | 10.1 | [[Math 10.1 Relations and Functions]] | [[Math Ch3 Functions]] | |
 | 10.2 | [[Math 10.2 Polynomial Functions]] | [[Math Ch3 Functions]] | |
@@ -138,9 +138,9 @@ Every unit of the 2023 Grade 9–12 textbooks and its chapter. The last column r
 | 10.7 | [[Math 10.7 Coordinate Geometry]] | [[Math Ch6 Coordinate Geometry and Transformations]] | |
 | 11.1 | [[Math 11.1 Relations and Functions]] | [[Math Ch3 Functions]] | |
 | 11.2 | [[Math 11.2 Rational Expressions and Rational Functions]] | [[Math Ch3 Functions]] | |
-| 11.3 | [[Math 11.3 Matrices]] | [[Math Ch8 Matrices and Determinants]] | |
-| 11.4 | [[Math 11.4 Determinants and Their Properties]] | [[Math Ch8 Matrices and Determinants]] | |
-| 11.5 | [[Math 11.5 Vectors]] | [[Math Ch7 Vectors]] | |
+| 11.3 | [[Math 11.3 Matrices]] | [[Math Ch7 Matrices and Determinants]] | |
+| 11.4 | [[Math 11.4 Determinants and Their Properties]] | [[Math Ch7 Matrices and Determinants]] | |
+| 11.5 | [[Math 11.5 Vectors]] | [[Math Ch8 Vectors]] | |
 | 11.6 | [[Math 11.6 Transformations of the Plane]] | [[Math Ch6 Coordinate Geometry and Transformations]] | |
 | 11.7 | [[Math 11.7 Statistics]] | [[Math Ch9 Statistics and Probability]] | |
 | 11.8 | [[Math 11.8 Probability]] | [[Math Ch9 Statistics and Probability]] | |

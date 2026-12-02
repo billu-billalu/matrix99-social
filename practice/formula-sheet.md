@@ -58,11 +58,11 @@ Every formula from the Economics, Geography and Math chapter guides.
 | Circle: (x − h)² + (y − k)² = r² (10.7 §7.5) | [[Math Ch6 Coordinate Geometry and Transformations]] |
 | Reflection in y = x: (x, y) → (y, x) (11.6 §6.3) | [[Math Ch6 Coordinate Geometry and Transformations]] |
 | Rotation 90° anticlockwise about the origin: (x, y) → (−y, x) (11.6 §6.4) | [[Math Ch6 Coordinate Geometry and Transformations]] |
-| ∣a∣ = √(x² + y²) in 2-D; √(x² + y² + z²) in 3-D (11.5 §5.2) | [[Math Ch7 Vectors]] |
-| a · b = x₁x₂ + y₁y₂ + z₁z₂ = ∣a∣∣b∣ cos θ (11.5 §5.3) | [[Math Ch7 Vectors]] |
-| 2×2 determinant: ad − bc (11.4 §4.1) | [[Math Ch8 Matrices and Determinants]] |
-| 2×2 inverse: (1/(ad − bc)) × [d, −b; −c, a] (11.4 §4.5) | [[Math Ch8 Matrices and Determinants]] |
-| Cramer's rule: x = Dₓ/D, y = D_y/D (11.4 §4.6) | [[Math Ch8 Matrices and Determinants]] |
+| ∣a∣ = √(x² + y²) in 2-D; √(x² + y² + z²) in 3-D (11.5 §5.2) | [[Math Ch8 Vectors]] |
+| a · b = x₁x₂ + y₁y₂ + z₁z₂ = ∣a∣∣b∣ cos θ (11.5 §5.3) | [[Math Ch8 Vectors]] |
+| 2×2 determinant: ad − bc (11.4 §4.1) | [[Math Ch7 Matrices and Determinants]] |
+| 2×2 inverse: (1/(ad − bc)) × [d, −b; −c, a] (11.4 §4.5) | [[Math Ch7 Matrices and Determinants]] |
+| Cramer's rule: x = Dₓ/D, y = D_y/D (11.4 §4.6) | [[Math Ch7 Matrices and Determinants]] |
 | nPr = n!/(n − r)!; nCr = n!/(r!(n − r)!) (11.8 §8.3) | [[Math Ch9 Statistics and Probability]] |
 | P(A∪B) = P(A) + P(B) − P(A∩B) (11.8 §8.7) | [[Math Ch9 Statistics and Probability]] |
 | Independent events: P(A∩B) = P(A) × P(B) (11.8 §8.7) | [[Math Ch9 Statistics and Probability]] |

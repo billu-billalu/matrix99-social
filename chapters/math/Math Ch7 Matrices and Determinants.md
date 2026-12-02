@@ -1,9 +1,9 @@
 ---
 subject: math
-chapter: 8
+chapter: 7
 units: [11.3, 11.4]
 ---
-# Math Ch8 Matrices and Determinants
+# Math Ch7 Matrices and Determinants
 
 Matrices organize systems of equations. Determinants tell you whether a unique solution exists and help find it.
 

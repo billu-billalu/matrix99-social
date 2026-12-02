@@ -1,15 +1,16 @@
 ---
 subject: math
-chapter: 7
+chapter: 8
 units: [9.8, 11.5]
 ---
-# Math Ch7 Vectors
+# Math Ch8 Vectors
 
 Vectors carry both size and direction. Grade 11 adds 3-D and the two products, which appear in Physics as well.
 
 ## Reading path
 - [ ] [[Math 9.8 Vectors in Two Dimensions]] §8.2–8.5
 - [ ] [[Math 11.5 Vectors]] §5.2: 2-D and 3-D
+- [ ] Recap [[Math 11.4 Determinants and Their Properties]] §4.1–4.3 (2×2 and 3×3 determinants): the cross product is defined as one
 - [ ] §5.3–5.4: dot and cross product (with Phys 11.2 Vectors §2.4)
 - [ ] §5.5–5.6: applications
 

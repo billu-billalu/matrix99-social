@@ -2,7 +2,7 @@
 subject: math
 grade: 11
 unit: 5
-chapter: "[[Math Ch7 Vectors]]"
+chapter: "[[Math Ch8 Vectors]]"
 book: "[[math-g11.pdf]]"
 pages: 251-312
 pdf_pages: 263-325

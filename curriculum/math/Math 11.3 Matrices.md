@@ -2,7 +2,7 @@
 subject: math
 grade: 11
 unit: 3
-chapter: "[[Math Ch8 Matrices and Determinants]]"
+chapter: "[[Math Ch7 Matrices and Determinants]]"
 book: "[[math-g11.pdf]]"
 pages: 131-206
 pdf_pages: 144-219
