@@ -13,11 +13,11 @@ verified: true
 
 Main treatment of Ethiopian heritages, in a long unnumbered section after §9.2.
 
-| § | Section | Tag | Link |
-|---|---|---|---|
-| 9.1 | Indigenous knowledge: definition and characteristics | SKIM | study at [[Hist 10.9 Indigenous Knowledge and Heritages of Ethiopia]] §9.1; indigenous practices: [[Geog 12.6 Solutions to Environmental and Sustainability Problems]] §6.5 |
-| 9.2 | Indigenous knowledge and development | SKIM | study at [[Hist 10.9 Indigenous Knowledge and Heritages of Ethiopia]] §9.1; indigenous knowledge and development: [[Econ 12.6 Poverty and Inequality]] §6.6 |
-| — | Heritages of Ethiopia (unnumbered in the book): values, types, UNESCO sites | CORE | first read: [[Hist 10.9 Indigenous Knowledge and Heritages of Ethiopia]] §9.2 |
+| §   | Section                                                                     | Tag  | Link                                                                                                                                                                        |
+| --- | --------------------------------------------------------------------------- | ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9.1 | Indigenous knowledge: definition and characteristics                        | SKIM | study at [[Hist 10.9 Indigenous Knowledge and Heritages of Ethiopia]] §9.1; indigenous practices: [[Geog 12.6 Solutions to Environmental and Sustainability Problems]] §6.5 |
+| 9.2 | Indigenous knowledge and development                                        | SKIM | study at [[Hist 10.9 Indigenous Knowledge and Heritages of Ethiopia]] §9.1; indigenous knowledge and development: [[Econ 12.6 Poverty and Inequality]] §6.6                 |
+| 9.3 | Heritages of Ethiopia (unnumbered in the book): values, types, UNESCO sites | CORE | first read: [[Hist 10.9 Indigenous Knowledge and Heritages of Ethiopia]] §9.2                                                                                               |
 
 ## You should be able to
 - [ ] Identify Ethiopia's knowledge systems
